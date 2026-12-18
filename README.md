@@ -7,7 +7,7 @@ A cloud file manager, powered by rclone.
 
 
 ## Features
-Use your cloud storage like a local folder.                                             |                               Keep your files private on any cloud provider with crypt remotes.                           Don't give up features or comfort just because it runs on a phone.
+Use your cloud storage like a local folder. Keep your files private on any cloud provider with crypt remotes.                Don't give up features or comfort just because it runs on a phone.
 
 - **File Management** (list, view, download, upload, move, rename, delete files and folders)
 - **Streaming** (Stream media files, serve files and directories over FTP, HTTP, WebDAV or DLNA)
